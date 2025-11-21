@@ -1,0 +1,6 @@
+openai-whisper
+soundfile
+demucs
+openai
+tqdm
+python-dotenv
